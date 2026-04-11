@@ -1,0 +1,15 @@
+# Local data (do not commit full USDA bundle)
+FoodData_Central_foundation_food_csv_*/
+*.zip
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.db
+**/*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep docs/API_Reference.pdf tracked (required for coursework)
